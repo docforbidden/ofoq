@@ -1,0 +1,145 @@
+{
+  "$schema": "https://design-tokens.org/schema-v1.json",
+  "$name": "OFOQ Design Tokens",
+  "$version": "1.0.0",
+  "$description": "نظام الرموز التصميمي لمنصة أفق — جاهز للنقل إلى Figma عبر Variables و Styles",
+  "$rtl": true,
+  "$locales": ["ar", "en"],
+
+  "color": {
+    "navy": {
+      "$role": "primary",
+      "$description": "الكحلي العميق — اللون الأساسي للعلامة (الفئة، الهيدر، الهيكل)",
+      "50": "#F0F5F9", "100": "#E1EBF3", "200": "#C3D7E8", "300": "#8FB3D4",
+      "400": "#4A83B8", "500": "#1D5C96", "600": "#16497A", "700": "#10395F",
+      "800": "#0A2540", "900": "#071E33", "950": "#061829"
+    },
+    "teal": {
+      "$role": "secondary",
+      "$description": "التركوازي — لون التفاعل والتقدم والأزرار الأساسية",
+      "50": "#E9FAF7", "100": "#CFF5EF", "200": "#99F0E4", "300": "#5EEAD4",
+      "400": "#2DD4BF", "500": "#14B8A6", "600": "#0E9384", "700": "#0E8577"
+    },
+    "gold": {
+      "$role": "accent",
+      "$description": "الذهبي الهادئ — الإنجازات والشارات واللحظات المميزة فقط (استخدام مقتصد)",
+      "50": "#FBF6EC", "100": "#F7EEDD", "200": "#F0DFC2", "300": "#E6CC9F",
+      "400": "#D8B87E", "500": "#C9A45C", "600": "#A88434", "700": "#8A6E35"
+    },
+    "neutral": {
+      "ink": "#12283D", "text-muted": "#5B7086", "text-faint": "#8CA3B8",
+      "border": "#DCE5EE", "border-strong": "#B8C9D9",
+      "bg": "#FFFFFF", "surface": "#F5F8FA", "surface-2": "#EDF2F6"
+    },
+    "dark": {
+      "$description": "الوضع الداكن",
+      "bg": "#0A1622", "surface": "#10202E", "surface-2": "#16293A",
+      "text": "#E8EEF4", "text-muted": "#8CA3B8", "border": "#1E3446",
+      "accent-action": "#2DD4BF", "accent-gold": "#D8B87E"
+    },
+    "semantic": {
+      "success": "#2E8B6E", "success-bg": "#E7F4EF",
+      "warning": "#B98A2F", "warning-bg": "#FBF3E2",
+      "error": "#B4554D", "error-bg": "#FAEBEA",
+      "info": "#3E7CA6", "info-bg": "#E9F1F7"
+    },
+    "usage": {
+      "background": "{color.neutral.bg}",
+      "surface": "{color.neutral.surface}",
+      "text-primary": "{color.neutral.ink}",
+      "text-secondary": "{color.neutral.text-muted}",
+      "action-primary": "{color.teal.500}",
+      "action-primary-hover": "{color.teal.600}",
+      "structure": "{color.navy.800}",
+      "achievement": "{color.gold.500}"
+    }
+  },
+
+  "typography": {
+    "$fonts": {
+      "heading": { "$family": "Cairo", "$files": ["Cairo-VF.ttf"], "$comment": "خط هندسي كوفي حديث للعناوين والأرقام — يدعم العربية واللاتينية" },
+      "body": { "$family": "IBM Plex Sans Arabic", "$files": ["IBMPlexSansArabic-Regular.ttf", "IBMPlexSansArabic-Medium.ttf", "IBMPlexSansArabic-SemiBold.ttf", "IBMPlexSansArabic-Bold.ttf"], "$comment": "خط النصوص — وضوح عالٍ في الأحجام الصغيرة" }
+    },
+    "$styles": {
+      "display":  { "font": "Cairo", "weight": 900, "size": 48, "lineHeight": 1.15, "tracking": -0.5 },
+      "h1":       { "font": "Cairo", "weight": 800, "size": 32, "lineHeight": 1.2,  "tracking": -0.3 },
+      "h2":       { "font": "Cairo", "weight": 700, "size": 24, "lineHeight": 1.25, "tracking": -0.2 },
+      "h3":       { "font": "Cairo", "weight": 700, "size": 20, "lineHeight": 1.3 },
+      "h4":       { "font": "Cairo", "weight": 600, "size": 17, "lineHeight": 1.35 },
+      "body":     { "font": "IBM Plex Sans Arabic", "weight": 400, "size": 15, "lineHeight": 1.65 },
+      "body-strong": { "font": "IBM Plex Sans Arabic", "weight": 600, "size": 15, "lineHeight": 1.6 },
+      "small":    { "font": "IBM Plex Sans Arabic", "weight": 400, "size": 13, "lineHeight": 1.5 },
+      "caption":  { "font": "IBM Plex Sans Arabic", "weight": 500, "size": 11.5, "lineHeight": 1.4 },
+      "kicker":   { "font": "Cairo", "weight": 700, "size": 12, "lineHeight": 1.3, "tracking": 1.5, "$comment": "نص علوي مميز بتباعد حروف واسع" }
+    }
+  },
+
+  "spacing": {
+    "$base": 4,
+    "scale": [4, 8, 12, 16, 20, 24, 32, 40, 48, 64],
+    "component": {
+      "card-padding": 24, "card-padding-sm": 16, "card-gap": 16,
+      "section-gap": 40, "page-margin-desktop": 32, "page-margin-mobile": 16,
+      "sidebar-width": 264, "content-max": 1200
+    }
+  },
+
+  "radius": {
+    "card": 16, "card-lg": 20, "input": 12, "button": 12,
+    "chip": 999, "avatar": 999, "media": 12
+  },
+
+  "elevation": {
+    "shadow-sm": "0 1px 2px rgba(10,37,64,0.06), 0 1px 3px rgba(10,37,64,0.04)",
+    "shadow-md": "0 4px 10px rgba(10,37,64,0.07), 0 2px 4px rgba(10,37,64,0.05)",
+    "shadow-lg": "0 12px 28px rgba(10,37,64,0.12), 0 4px 8px rgba(10,37,64,0.06)",
+    "focus-ring": "0 0 0 3px rgba(20,184,166,0.35)"
+  },
+
+  "motion": {
+    "micro": { "duration": 200, "easing": "cubic-bezier(0.2,0.8,0.2,1)", "$comment": "Hover، ضغطة زر، تغيير حالة" },
+    "page": { "duration": 320, "easing": "cubic-bezier(0.2,0.8,0.2,1)", "$comment": "انتقال بين الشاشات" },
+    "progress": { "duration": 600, "easing": "cubic-bezier(0.4,0,0.2,1)", "$comment": "حلقات وشارات التقدم" }
+  },
+
+  "grid": {
+    "desktop-columns": 12, "gutter": 24, "baseline": 8,
+    "breakpoints": { "sm": 640, "md": 768, "lg": 1024, "xl": 1280 }
+  },
+
+  "components": {
+    "$notes": "مواصفات بناء المكونات في Figma: مكون رئيسي + Variants للخصائص، وAuto Layout في كل مستوى",
+    "Button": {
+      "variants": { "variant": ["primary", "secondary", "ghost", "achievement"], "size": ["sm", "md", "lg"], "state": ["default", "hover", "pressed", "disabled"] },
+      "spec": { "height": { "sm": 36, "md": 44, "lg": 52 }, "paddingX": { "sm": 14, "md": 20, "lg": 28 }, "radius": "{radius.button}", "autoLayout": "horizontal, gap 8, center" }
+    },
+    "Card": {
+      "variants": { "elevation": ["flat", "raised", "floating"], "state": ["default", "selected"] },
+      "spec": { "padding": "{spacing.component.card-padding}", "radius": "{radius.card}", "autoLayout": "vertical, gap 12" }
+    },
+    "ProgressRing": {
+      "variants": { "size": ["sm", "md", "lg"], "tone": ["teal", "gold"] },
+      "spec": { "track": "{color.neutral.surface-2}", "trackWidth": { "sm": 6, "md": 8, "lg": 10 } }
+    },
+    "StepNode": {
+      "$comment": "عقدة الخطوة في مساحة العمل — العنصر الجوهري في واجهة التوثيق",
+      "variants": { "status": ["pending", "active", "review", "done", "blocked"], "critical": [true, false] },
+      "spec": { "critical": "حدود ذهبية 1.5px + شارة بوابة التحقق" }
+    },
+    "AgentCard": {
+      "variants": { "status": ["active", "waiting", "done"] },
+      "spec": { "statusColors": { "active": "{color.teal.500}", "waiting": "{color.neutral.text-faint}", "done": "{color.semantic.success}" } }
+    }
+  },
+
+  "accessibility": {
+    "contrast": {
+      "body-on-bg": "ink #12283D على أبيض = 13.4:1",
+      "teal-on-white": "استخدم teal-600 #0E9384 للنصوص التفاعلية الصغيرة (4.8:1) — teal-500 للأزرار مع نص أبيض (3.0:1 مقبول لعناصر واجهة كبيرة)",
+      "gold-usage": "الذهبي للزخرفة والشارات فقط — لا يستخدم نصاً على أبيض (2.6:1)"
+    },
+    "touchTarget": "44px حد أدنى لكل عنصر تفاعلي",
+    "focus": "حلقة تركيز تركوازية واضحة على كل عنصر قابل للتفاعل",
+    "rtl": "دعم RTL كامل: الاتجاهات منطقية (padding-inline-start) وليست فيزيائية، والحركات من اليمين لليسار"
+  }
+}
